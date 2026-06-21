@@ -1,0 +1,22 @@
+{
+  "name": "flashsale-order-service",
+  "version": "2.2.0",
+  "description": "Enterprise Grade Order Management Subsystem with Async Worker and Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "worker": "node worker.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.5",
+    "qs": "^6.15.2",
+    "redis": "^6.0.0",
+    "uuid": "^14.0.1"
+  },
+  "author": "System Architect",
+  "license": "MIT"
+}

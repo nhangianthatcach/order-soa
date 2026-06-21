@@ -1,0 +1,4 @@
+[2026-06-20 23:11:57] INFO: ✅ MySQL: Connection Pool đã mở.
+[2026-06-20 23:11:57] INFO: ✅ RabbitMQ: Đang rình mồi tại [flashsale_orders_queue]. Sẵn sàng nhận đơn!
+[2026-06-20 23:20:31] INFO: ✅ MySQL: Connection Pool đã mở.
+[2026-06-20 23:20:32] INFO: ✅ RabbitMQ: Đang rình mồi tại [flashsale_orders_queue]. Sẵn sàng nhận đơn!
